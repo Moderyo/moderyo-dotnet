@@ -1,0 +1,35 @@
+## Build results
+bin/
+obj/
+out/
+publish/
+nupkg/
+
+## IDE
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.idea/
+
+## NuGet
+*.nupkg
+*.snupkg
+packages/
+
+## OS
+.DS_Store
+Thumbs.db
+
+## dotnet
+*.swp
+*.*~
+project.lock.json
+.dotnet/
+.tools/
+
+## Test results
+TestResults/
+coverage/
