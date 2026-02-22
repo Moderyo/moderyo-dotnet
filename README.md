@@ -290,13 +290,13 @@ public class GameChatService
 
 Full runnable examples for .NET and other languages:
 
-**[moderyo/playground-examples](https://github.com/moderyo/playground-examples/tree/main/dotnet)**
+**[Moderyo/playground-examples](https://github.com/Moderyo/playground-examples/tree/main/dotnet)**
 
 ## Development
 
 ```bash
 # Clone repository
-git clone https://github.com/moderyo/moderyo-dotnet.git
+git clone https://github.com/Moderyo/moderyo-dotnet.git
 cd moderyo-dotnet
 
 # Build
@@ -308,6 +308,13 @@ dotnet test
 # Pack for NuGet
 dotnet pack src/Moderyo/Moderyo.csproj -c Release -o ./nupkg
 ```
+
+## Links
+
+- **NuGet:** [nuget.org/packages/Moderyo](https://www.nuget.org/packages/Moderyo)
+- **Documentation:** [docs.moderyo.com/sdk/dotnet](https://docs.moderyo.com/sdk/dotnet)
+- **GitHub:** [github.com/Moderyo/moderyo-dotnet](https://github.com/Moderyo/moderyo-dotnet)
+- **Website:** [moderyo.com](https://moderyo.com)
 
 ## License
 
